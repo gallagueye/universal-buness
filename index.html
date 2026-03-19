@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Homepage</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #3e2a91;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #2d1a72;
+            padding: 1rem;
+            text-align: center;
+        }
+        .hero {
+            height: 400px;
+            background: url('hero-image.jpg') no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+        }
+        .featured-products {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 2rem;
+        }
+        .product {
+            background: #5c4c9b;
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+        footer {
+            background: #2d1a72;
+            padding: 1rem;
+            text-align: center;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Store</h1>
+    </header>
+    <div class="hero">
+        <h1>Your E-commerce Partner</h1>
+    </div>
+    <section class="featured-products">
+        <div class="product">
+            <h2>Product 1</h2>
+            <p>Description of product 1.</p>
+            <p>$19.99</p>
+        </div>
+        <div class="product">
+            <h2>Product 2</h2>
+            <p>Description of product 2.</p>
+            <p>$29.99</p>
+        </div>
+        <div class="product">
+            <h2>Product 3</h2>
+            <p>Description of product 3.</p>
+            <p>$39.99</p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026 E-commerce Site. All rights reserved.</p>
+    </footer>
+</body>
+</html>
